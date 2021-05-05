@@ -1,4 +1,4 @@
-1. Da li će biti jedan korisnik aplikacije ili više njih?1. 
+1. Da li će biti jedan korisnik aplikacije ili više njih?
 1. Koje funkcionalnosti ocekujete unutar aplikacije?
 1. Ukoliko postoji više tipova korisnika da li postoje i specifične funkcionalnosti za koje su specificne za taj tip korisnika?
 1. Da li je potreban login u aplikaciju i ko se može logovati da bi koristio aplikaciju?
